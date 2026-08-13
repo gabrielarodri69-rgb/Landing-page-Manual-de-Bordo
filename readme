@@ -1,0 +1,236 @@
+<div align="center">
+
+# ⚓ Manual de Bordo
+
+```
+~  ~  ~  ~  ~  ~  ~  ~  ~  ~  ~  ~  ~  ~  ~  ~  ~  ~
+        🌊  Sua Rotina, Sua Aventura  🌊
+~  ~  ~  ~  ~  ~  ~  ~  ~  ~  ~  ~  ~  ~  ~  ~  ~  ~
+```
+
+> *"A última coisa que você vai ter é uma rotina chata e maçante!"*
+> — **Gabriela (San)**, Capitã do Manual de Bordo
+
+<br/>
+
+[![Status](https://img.shields.io/badge/STATUS-EM%20ALTO%20MAR%20⚓-00CCFF?style=for-the-badge&logoColor=white)](.)
+[![Versão](https://img.shields.io/badge/VERSÃO-1.0.0-35D7FF?style=for-the-badge)](.)
+[![Feito com](https://img.shields.io/badge/FEITO%20COM-Vanilla%20HTML%20%2B%20CSS%20%2B%20JS-9EECFF?style=for-the-badge)](.)
+[![Licença](https://img.shields.io/badge/LICENÇA-MIT-D2F7FF?style=for-the-badge)](.)
+
+<br/>
+
+</div>
+
+---
+
+## 🗺️ Índice
+
+- [O Que É Isso?](#-o-que-é-isso)
+- [A Missão](#-a-missão)
+- [Funcionalidades](#️-funcionalidades)
+- [Estética e Atmosfera](#-estética--atmosfera)
+- [A Ciência Por Trás](#-a-ciência-por-trás)
+- [Tecnologias](#️-tecnologias)
+- [Como Rodar](#-como-rodar)
+- [Sobre a Criadora](#️-sobre-a-criadora)
+- [Licença](#-licença)
+
+---
+
+## 🌊 O Que É Isso?
+
+**Manual de Bordo** é um Web App de **gamificação de rotina** — uma plataforma que transforma tarefas diárias em **Quests épicas**, elimina planilhas entediantes e faz com que a organização se sinta como uma aventura digna de um grande capitão.
+
+```
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ ~                                                    ~
+ ~   Imagine que suas tarefas são missões épicas...   ~
+ ~   Que cada dia completo te dá XP e conquistas...   ~
+ ~   Que sua rotina parece um RPG ao invés de uma     ~
+ ~   lista interminável de obrigações chatas.          ~
+ ~                                                    ~
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                      🏴‍☠️
+```
+
+Nasceu da curiosidade de uma **iniciante em programação** que queria explorar novas formas de desenvolver — e se tornou um projeto completo com identidade visual própria, animações fluidas e uma experiência que faz você *querer* organizar sua vida.
+
+---
+
+## ✨ A Missão
+
+```
+ ┌─────────────────────────────────────────────────────┐
+ │                                                     │
+ │  🎯 OBJETIVO                                        │
+ │  Transformar a gestão de rotina de algo árido       │
+ │  e tedioso em uma experiência visual, divertida     │
+ │  e motivadora — sem abrir mão da organização.       │
+ │                                                     │
+ │  💡 PROBLEMA → SOLUÇÃO                              │
+ │                                                     │
+ │  ❌ Planilhas chatas       ✅ Quests visuais c/ XP  │
+ │  ❌ Listas desmotivadoras  ✅ Conquistas e emblemas  │
+ │  ❌ Sem senso de progresso ✅ IA gerando tarefas     │
+ │  ❌ Rotina = obrigação     ✅ Rotina = aventura      │
+ │                                                     │
+ └─────────────────────────────────────────────────────┘
+```
+
+---
+
+## ⚔️ Funcionalidades
+
+### 🤖 Gerar Tarefas com IA
+A inteligência artificial analisa seus **objetivos**, **humor** e **histórico** para criar entre 3 a 7 quests personalizadas por dia. Você aceita, edita ou descarta — a decisão final é sempre sua, capitão(ã).
+
+### 🏅 Rastrear Conquistas
+Sistema completo de **XP, níveis e emblemas**. Cada quest concluída alimenta sua barra de progresso. Ao subir de nível, uma animação especial celebra sua vitória.
+
+### 📝 Diário de Bordo
+Espaço para registrar **reflexões, aprendizados e vitórias** do dia. Com sistema de tags (`#foco`, `#vitória`, `#aprendizado`) e calendário visual para revisitar entradas antigas.
+
+### ⚔️ Tripulação & Perfil
+Personalize seu **avatar estilo anime**, defina seu título de aventureiro e desbloqueie itens exclusivos conforme evolui. Sua identidade de herói, do seu jeito.
+
+---
+
+## 🎨 Estética & Atmosfera
+
+```
+      ☁️         ☁️              ☁️
+               ☁️        ☁️
+ ──────────────────────────────────────────
+ 🌊  ~  ~  ~  ~  ~  ~  ~  ~  ~  ~  🌊
+   ~  ~  ~  ~  ~  ~  ~  ~  ~  ~  ~
+     °   °   °   °   °   °   °   °
+       °     Fundo do Mar Cristalino   °
+```
+
+Interface construída ao redor de uma única paleta de cores — **Sky Blue**:
+
+| Tom | HEX | Uso |
+|-----|-----|-----|
+| ☁️ Bruma do Mar | `#D2F7FF` | Fundo modo claro |
+| 🌊 Vaga Suave | `#9EECFF` | Elementos secundários |
+| 🏖️ Onda Média | `#69E2FF` | Bordas e separadores |
+| 🌀 Corrente | `#35D7FF` | Gradientes |
+| ⚡ Profundeza | `#00CCFF` | CTAs e destaques |
+| 🌑 Oceano Noturno | `#083550` | Fundo modo escuro |
+| ✨ Ouro do Tesouro | `#FFD700` | Logo e destaques premium |
+
+**Elementos visuais únicos:**
+
+- 🫧 **Bolhas animadas** em canvas — flutuam pelo fundo em ambos os modos (claro e escuro)
+- 💥 **Burst de bolhas** ao clicar ou tocar a tela (mouse & touch)
+- 🌟 **Estrelas-do-mar animadas** orbitando a foto da criadora — se afastam ao toque
+- 🌙 **Dark Mode** com fundo oceano profundo `#083550`, sem perder legibilidade
+- 🎞️ **Scroll reveal** suave em todas as seções
+- 🔤 Tipografia pirata: `Pirata One`, `Cinzel Decorative`, `Nunito`
+
+---
+
+## 🧠 A Ciência Por Trás
+
+Porque gamificar a rotina não é capricho — é estratégia com base científica:
+
+| Pesquisa | Resultado |
+|---|---|
+| 🧠 **Psicologia Cognitiva** | Rotinas reduzem o gasto cognitivo com decisões repetitivas (*decision fatigue*) |
+| ⏱️ **Duke University, 2006** | 45% dos comportamentos são hábitos — estruturá-los eleva a produtividade em até 40% |
+| 😴 **National Sleep Foundation** | Horários regulares regulam o ritmo circadiano e melhoram a qualidade do sono |
+| 🎮 **Gartner Research** | Gamificação aumenta o engajamento em atividades em até **48%** vs métodos tradicionais |
+| 💆 **American Psychological Assoc.** | Previsibilidade da rotina reduz cortisol e oferece segurança psicológica |
+| 🎯 **Dr. Gail Matthews** | Metas escritas têm **42% mais chance** de serem alcançadas |
+
+---
+
+## 🛠️ Tecnologias
+
+```
+ ╔══════════════════════════════════════════════╗
+ ║                                              ║
+ ║   HTML5        ████████████████████  100%    ║
+ ║   CSS3         ████████████████████  100%    ║
+ ║   JavaScript   ████████████████████  100%    ║
+ ║   Canvas API   ████████████████░░░░   80%    ║
+ ║   Google Fonts ████████████████████  100%    ║
+ ║   Café ☕      ████████████████████   ∞ %    ║
+ ║                                              ║
+ ╚══════════════════════════════════════════════╝
+```
+
+**Sem frameworks. Sem dependências externas.**
+Tudo construído em **Vanilla HTML + CSS + JavaScript puro** — escolha intencional para aprender as bases da web de forma sólida e sem atalhos.
+
+---
+
+## 🚀 Como Rodar
+
+Não precisa de servidor, instalação ou configuração. É HTML puro — basta abrir!
+
+```bash
+# 1. Clone o repositório
+git clone https://github.com/gabriela-san/manual-de-bordo.git
+
+# 2. Entre na pasta
+cd manual-de-bordo
+
+# 3. Abra no navegador
+# Arraste o arquivo manual-de-bordo.html para qualquer navegador
+# ou use um servidor local:
+npx serve .
+```
+
+**Compatibilidade:**
+
+| Navegador | Suporte |
+|-----------|---------|
+| Chrome 90+ | ✅ Completo |
+| Firefox 88+ | ✅ Completo |
+| Safari 14+ | ✅ Completo |
+| Edge 90+ | ✅ Completo |
+| Mobile iOS / Android | ✅ Otimizado para touch |
+
+---
+
+## 👩‍✈️ Sobre a Criadora
+
+<div align="center">
+
+**Gabriela Rodrigues**
+*✦ Gabriela (San) ✦*
+
+*Iniciante em programação apaixonada por design, cores e experiências que trazem leveza para o dia a dia.*
+
+`🎨 Design` &nbsp; `✨ Gamificação` &nbsp; `💻 Programação` &nbsp; `🌊 UI/UX` &nbsp; `🎭 Arte`
+
+</div>
+
+---
+
+## 📜 Licença
+
+```
+MIT License — Use, remixe, aprenda, compartilhe.
+Só não esqueça de dar créditos à capitã! 🏴‍☠️
+
+Copyright (c) 2025 Gabriela Rodrigues (San)
+```
+
+---
+
+<div align="center">
+
+⚓ &nbsp;&nbsp; 🌊 &nbsp;&nbsp; ⚓ &nbsp;&nbsp; 🌊 &nbsp;&nbsp; ⚓
+
+*Feito com 💙, muito café ☕ e uma pitada de magia oceânica por* **Gabriela (San)**
+
+*"Rotina chata? Nunca mais. ⚔️"*
+
+⚓ &nbsp;&nbsp; 🌊 &nbsp;&nbsp; ⚓ &nbsp;&nbsp; 🌊 &nbsp;&nbsp; ⚓
+
+**[⬆️ Voltar ao topo](#-manual-de-bordo)**
+
+</div>
